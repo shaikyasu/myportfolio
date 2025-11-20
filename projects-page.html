@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Projects — Shaik Yaseen</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-fade">
+
+<header>
+  <div class="nav-left">Shaik Yaseen</div>
+  <nav>
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="about-page.html" class="nav-link">About</a>
+    <a href="projects-page.html" class="nav-link active">Projects</a>
+    <a href="education-page.html" class="nav-link">Education</a>
+    <a href="experience-page.html" class="nav-link">Experience</a>
+    <a href="contact-page.html" class="nav-link">Contact</a>
+
+    <label class="theme-switch" title="Toggle theme">
+      <input type="checkbox" id="theme-toggle" aria-label="Toggle theme" />
+      <span class="slider"></span>
+    </label>
+  </nav>
+</header>
+
+<main class="container">
+  <h2 class="reveal-up">Projects</h2>
+
+  <section class="cards-grid">
+    <article class="card reveal-up tilt">
+      <h3>Brain Tumor Detection Using CNN</h3>
+      <div class="meta">Python • TensorFlow • OpenCV</div>
+      <p>Built a CNN to classify MRI images with high accuracy.</p>
+
+      <button class="btn outline btn-shine" onclick="toggleDetails(this,'tumor-details')">Show More</button>
+
+      <div id="tumor-details" style="display:none; margin-top:15px;">
+        <p><strong>Key Skills:</strong> Python, TensorFlow, Google Colab, Visual Studio, Transfer Learning, OpenCV</p>
+
+        <ul>
+          <li>Developed a deep learning CNN model to classify MRI brain tumors into four classes (Glioma, Meningioma, Pituitary, No Tumor).</li>
+          <li>Implemented techniques like image preprocessing, data augmentation and transfer learning for improved accuracy.</li>
+          <li>Achieved over <strong>85% accuracy</strong> in classification using evaluation metrics & confusion matrix.</li>
+          <li>Suggested improvements such as clinical integration and expanding dataset variability for better generalization.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card reveal-up delay-1 tilt">
+      <h3>To-Do Application</h3>
+      <div class="meta">Java • JSP • Servlets • MySQL</div>
+      <p>Task manager with login, CRUD and sessions.</p>
+      <button class="btn outline btn-shine" onclick="toggleDetails(this,'todo-details')">Show More</button>
+      <div id="todo-details" style="display:none; margin-top:15px;">
+        <p>Key Skills: Java, JSP, Servlets, MySQL, JDBC</p>
+        <ul>
+          <li>Implemented user registration/login, sessions and CRUD for tasks.</li>
+          <li>Used MySQL (XAMPP) for persistent data storage.</li>
+        </ul>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<script src="theme.js"></script>
+</body>
+</html>
